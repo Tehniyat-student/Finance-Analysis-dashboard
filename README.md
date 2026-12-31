@@ -1,9 +1,9 @@
-Title
-# Finance-Analysis-dashboard
+Title :
+# Finance Analysis Dashboard
 
 
 Description:
-The **Finance Insights Dashboard** is an interactive Power BI dashboard designed to analyze financial transaction data and provide meaningful insights into financial performance.The dashboard helps users monitor total financial amounts, compare current-year performance with the previous year, and understand Year-over-Year (YOY) changes through interactive visualizations and filters.
+The **Finance Analysis Dashboard** is an interactive Power BI dashboard designed to analyze financial transaction data and provide meaningful insights into financial performance.The dashboard helps users monitor total financial amounts, compare current-year performance with the previous year, and understand Year-over-Year (YOY) changes through interactive visualizations and filters.
 
 
 Project Objectives
